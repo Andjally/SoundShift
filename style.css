@@ -1,0 +1,64 @@
+/* 1. Menyembunyikan semua simbol rantai / anchor link bawaan Streamlit */
+.element-container a.header-anchor, 
+a.header-anchor, 
+[data-testid="stHeaderActionElements"],
+.aria-hidden {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+h1 a, h2 a, h3 a, h4 a {
+    display: none !important;
+}
+
+/* 2. Kartu Informasi Genre Musik */
+.genre-card {
+    background-color: #16161a; 
+    padding: 15px; 
+    border-radius: 8px; 
+    border-left: 4px solid #ccff00; 
+    min-height: 220px;
+}
+
+.genre-title {
+    color: #ccff00; 
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.genre-text {
+    margin: 8px 0 0 0; 
+    font-size: 13.5px; 
+    color: #e4e4e7; 
+    line-height: 1.5;
+}
+
+/* 3. Kartu Hasil Detail Per 30 Detik */
+.result-card {
+    background-color: #16161a; 
+    padding: 10px 15px; 
+    margin-bottom: 8px; 
+    border-radius: 6px; 
+    border-left: 4px solid #ccff00;
+}
+
+.result-time {
+    color: #f5f5f5;
+}
+
+.result-genre {
+    color: #ccff00; 
+    font-weight: bold;
+}
+
+/* 4. Membuat komponen di dalam kolom audio menjadi sejajar vertikal (rata tengah) */
+[data-testid="stHorizontalBlock"] {
+    align-items: center !important;
+}
+
+/* 5. Menghilangkan margin bawaan Streamlit pada teks kosong pembantu */
+.stWidgetLabel {
+    margin-bottom: 0px !important;
+}
